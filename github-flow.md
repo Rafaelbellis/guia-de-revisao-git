@@ -14,5 +14,3 @@ A main é a versão "oficial" do projeto, a que deve estar sempre funcionando. S
 
 O que significam o vermelho e o verde no diff?
 O diff mostra a diferença entre a versão antiga e a nova do arquivo. As linhas em vermelho (com -) foram removidas ou substituídas, e as linhas em verde (com +) foram adicionadas. Quando uma linha é alterada, ela aparece duas vezes: a antiga em vermelho e a nova em verde. É assim que o revisor vê rápido o que mudou, sem ler o arquivo inteiro.
-
-Quer que eu coloque o título e o texto no formulário do PR? Se sim, me diga se é para usar tudo ou só parte.
